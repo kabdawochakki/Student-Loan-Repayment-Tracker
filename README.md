@@ -247,26 +247,12 @@ Tests cover:
 - Analytics and summary functions
 - Authorization and security
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests for new functionality
-5. Ensure all tests pass
-6. Submit a pull request
 
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 🔗 Links
 
-- [Stacks Documentation](https://docs.stacks.co/)
-- [Clarity Language Reference](https://docs.stacks.co/clarity/)
-- [Clarinet Documentation](https://docs.hiro.so/stacks/clarinet)
-
----
 
 **Built with ❤️ on Stacks**
 
