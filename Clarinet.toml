@@ -9,6 +9,14 @@ requirements = []
 path = 'contracts/Student-Loan-Repayment-Tracker.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.loan-payment-index]
+path = 'contracts/loan-payment-index.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.delegated-payer-allowance]
+path = 'contracts/delegated-payer-allowance.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
