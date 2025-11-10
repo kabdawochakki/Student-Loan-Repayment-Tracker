@@ -17,6 +17,10 @@ epoch = 3.1
 path = 'contracts/delegated-payer-allowance.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.payment-receipts]
+path = 'contracts/payment-receipts.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
